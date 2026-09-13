@@ -1,0 +1,13 @@
+{
+  "id": "Chorus",
+  "name": "Chorus & Flanger",
+  "icon": "\ud83c\udf0a",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: CHORUS & FLANGER \u2014 multi-voice modulation DSP engine (oaChorus), bucket-brigade delay emulation & stereo width enhancer.",
+  "topic": "APK.audio/Gui/Display/Chorus",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.Chorus/index.html"
+}
