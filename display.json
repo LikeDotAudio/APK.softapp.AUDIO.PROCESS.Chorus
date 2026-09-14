@@ -9,5 +9,5 @@
   "description": "EVENT: CHORUS & FLANGER \u2014 multi-voice modulation DSP engine (oaChorus), bucket-brigade delay emulation & stereo width enhancer.",
   "topic": "APK.audio/Gui/Display/Chorus",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Chorus/index.html"
+  "app": "APK:Softapps/AUDIO.PROCESS.Chorus/index.html"
 }
