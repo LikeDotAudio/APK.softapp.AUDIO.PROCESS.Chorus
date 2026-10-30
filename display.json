@@ -1,13 +1,14 @@
 {
   "id": "Chorus",
   "name": "Chorus & Flanger",
-  "icon": "\ud83c\udf0a",
+  "icon": "🌊",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: CHORUS & FLANGER \u2014 multi-voice modulation DSP engine (oaChorus), bucket-brigade delay emulation & stereo width enhancer.",
-  "topic": "APK.audio/Gui/Display/Chorus",
+  "description": "EVENT: CHORUS & FLANGER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The chorus width box (four buttons, twelve combined modes; no flanger) runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Chorus/oaChorus.js).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Chorus/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Chorus/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
