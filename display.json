@@ -4,11 +4,8 @@
   "icon": "🌊",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: CHORUS & FLANGER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The chorus width box (four buttons, twelve combined modes; no flanger) runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Chorus/oaChorus.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Chorus/index.html",
+  "route": "#/chorus",
+  "description": "EVENT: CHORUS & FLANGER — a launcher entry for the desk window Dimensional Chorus (route #/chorus): the chorus width box (four buttons, twelve combined modes; no flanger) runs in AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Chorus/oaChorus.js). This folder holds no engine and publishes nothing; opening the tile opens that window (launcher pointer, PLAN-3415.01 convention).",
   "entry": "index.html",
   "tech": "web"
 }
